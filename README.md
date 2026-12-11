@@ -153,8 +153,6 @@ console.log(result.uri);
 - `ERR_ACTIVITY_NOT_FOUND`: Android could not open a share target.
 - `USER_CANCELLED`: iOS share sheet was dismissed without completing.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -164,6 +162,8 @@ console.log(result.uri);
 - [`@capgo/capacitor-share-target`](https://github.com/Cap-go/capacitor-share-target) ([docs](https://capgo.app/docs/plugins/share-target/)) — Send/export files out via OS share sheet with `capacitor-file-sharer`; receive files shared into your app with `capacitor-share-target`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
