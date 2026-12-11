@@ -155,6 +155,16 @@ console.log(result.uri);
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-file-opener`](https://github.com/Cap-go/capacitor-file-opener) ([docs](https://capgo.app/docs/plugins/file-opener/)) — Sharing and saving files via the OS share sheet on iOS, Android, and Web. Use when users need to export/send a file rather than just preview it; pair with `capacitor-share-target` to receive files shared into your app.
+- [`@capgo/capacitor-share-target`](https://github.com/Cap-go/capacitor-share-target) ([docs](https://capgo.app/docs/plugins/share-target/)) — Send/export files out via OS share sheet with `capacitor-file-sharer`; receive files shared into your app with `capacitor-share-target`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`share(...)`](#share)
